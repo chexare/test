@@ -1,0 +1,12 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "Volleyball Reservations API", "version": "0.1.0" },
+  "paths": {
+    "/auth/login": {
+      "post": {
+        "requestBody": { "content": { "application/json": { "schema": { "type":"object","properties": {"email": {"type":"string"},"password":{"type":"string"}}}}}},
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}
